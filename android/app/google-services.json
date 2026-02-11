@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "606724867640",
+    "project_id": "learnflutter-dfacf",
+    "storage_bucket": "learnflutter-dfacf.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:606724867640:android:c15edbeb6cfc3e4750c8cd",
+        "android_client_info": {
+          "package_name": "com.example.mystore"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "606724867640-v0hp7ehh33fs7hofnk9v5p8110ng55io.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB13GlAyO6xBH7ab3Zkmib5nUh39A6gcFs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "606724867640-v0hp7ehh33fs7hofnk9v5p8110ng55io.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "606724867640-jrjrq33vs2gira5dmkrd5t6ehkjba2ic.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.onTheWay"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:606724867640:android:353ba17242569dae50c8cd",
+        "android_client_info": {
+          "package_name": "com.example.on_the_way"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "606724867640-e7losrod9r7q3nbgv782u5fd9av1k0vq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.on_the_way",
+            "certificate_hash": "1bb8379383cd42164f39ba76097eb6b4130d7ead"
+          }
+        },
+        {
+          "client_id": "606724867640-v0hp7ehh33fs7hofnk9v5p8110ng55io.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB13GlAyO6xBH7ab3Zkmib5nUh39A6gcFs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "606724867640-v0hp7ehh33fs7hofnk9v5p8110ng55io.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "606724867640-jrjrq33vs2gira5dmkrd5t6ehkjba2ic.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.onTheWay"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
